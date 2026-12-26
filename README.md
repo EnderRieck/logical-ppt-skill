@@ -32,11 +32,16 @@ test ! -e "$HOME/.agents/skills/logical-ppt" && cp -R logical-ppt-skill/logical-
 
 > 用 $logical-ppt 审阅这份演示。先检查开头的问题有没有得到回答，再查相邻页和页内推导。对照实际页面，按影响大小列出问题位置、观众可能产生的误解和具体改法。
 
+**缩短讲解时间**
+
+> 用 $logical-ppt 把这场演示改为 5 分钟。保留原目标和必讲项，重新安排整场讲解，给出各段用时和合计。检查每个结论的依据是否讲清，并给观众留出读图和理解的时间。
+
 ## 检查内容
 
 | 层次 | 核心问题 |
 | --- | --- |
 | 全局逻辑 | 每页对主题有什么贡献？结尾回答了开头的全部关键问题吗？ |
+| 限时讲解 | 按正常语速能否在规定时间内讲清主线？超时后如何重排整场内容，保留关键推导？ |
 | 页间逻辑 | 读完上一页，为什么需要接着看这一页？ |
 | 页内逻辑 | 结论有哪些依据？并列内容在回答哪个共同问题？ |
 | 视觉表达 | 实际布局是否保留了递进、因果、条件、层级与对应关系？ |
@@ -46,5 +51,5 @@ test ! -e "$HOME/.agents/skills/logical-ppt" && cp -R logical-ppt-skill/logical-
 ## 文件与案例
 
 - [SKILL.md](logical-ppt/SKILL.md) 包含起稿、审稿和渲染后复查的具体规则。
-- [scenarios.md](logical-ppt/references/scenarios.md) 包含业务复盘、方案决策、操作培训和展览导览四个虚构案例，每例都有逐页提纲、关键页展开、全局检查及视觉复查。
+- [scenarios.md](logical-ppt/references/scenarios.md) 包含业务复盘、方案决策、操作培训和展览导览四个虚构案例。业务复盘另有 60 秒版本，展示如何把四页重排为两页，同时保留判断依据。
 - [openai.yaml](logical-ppt/agents/openai.yaml) 定义显示名称、简介和默认提示词。
