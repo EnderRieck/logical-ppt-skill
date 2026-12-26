@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPT 逻辑衔接"
+  short_description: "检查全局主线、页间承接与页内推导，核对排版是否准确表达逻辑关系"
+  default_prompt: "使用 $ppt-logic 检查整套演示是否回答了核心问题，再核对相邻页和页内推导。如果有实际页面，请检查布局是否保留原有关系，并给出具体改法。"
