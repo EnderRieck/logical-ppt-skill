@@ -51,5 +51,6 @@ test ! -e "$HOME/.agents/skills/logical-ppt" && cp -R logical-ppt-skill/logical-
 ## 文件与案例
 
 - [SKILL.md](logical-ppt/SKILL.md) 包含起稿、审稿和渲染后复查的具体规则。
-- [scenarios.md](logical-ppt/references/scenarios.md) 包含业务复盘、方案决策、操作培训和展览导览四个虚构案例。业务复盘另有 60 秒版本，展示如何把四页重排为两页，同时保留判断依据。
+- [scenarios.md](logical-ppt/references/scenarios.md) 包含业务复盘、方案决策、操作培训和展览导览四个虚构案例。
+- [限时讲解案例](logical-ppt/references/contrastive-learning.md)从信息论解释无人工类别标签的对比学习。对照 10 分钟、5 分钟和 60 秒的讲法，展示怎样保留关键推导、调整讲解目标，并用水印反例说明适用条件。
 - [openai.yaml](logical-ppt/agents/openai.yaml) 定义显示名称、简介和默认提示词。
